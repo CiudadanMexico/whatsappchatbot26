@@ -1,6 +1,5 @@
 **/node_modules/
-.env
-.env.*
 *.log
 db.json
 base-meta-json/db.json
+config.bat
